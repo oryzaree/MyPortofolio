@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { skills } from '../data/skills';
 import { Code2, Globe, Wrench, Users } from 'lucide-react';
+import SkillIcon from './SkillIcon';
 
 const categoryIcons = {
   "Programming": <Code2 size={20} />,
@@ -71,9 +72,10 @@ const Skills = () => {
                   <motion.div
                     key={skill.name}
                     variants={itemVariants}
-                    className="px-4 py-2 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded-full text-sm font-medium border border-slate-200 dark:border-slate-700 shadow-sm hover:border-primary-400 dark:hover:border-primary-600 hover:text-primary-600 dark:hover:text-primary-400 transition-colors cursor-default"
+                    className="inline-flex items-center gap-2.5 px-4 py-2 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded-full text-sm font-medium border border-slate-200 dark:border-slate-700 shadow-sm hover:border-primary-400 dark:hover:border-primary-600 hover:text-primary-600 dark:hover:text-primary-400 transition-all hover:-translate-y-0.5 cursor-default"
                   >
-                    {skill.name}
+                    <SkillIcon icon={skill.icon} className="w-5 h-5 shrink-0" />
+                    <span>{skill.name}</span>
                   </motion.div>
                 ))}
               </motion.div>
