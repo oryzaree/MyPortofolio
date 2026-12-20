@@ -16,6 +16,7 @@ export const skills = [
       { name: "Full-Stack Web Development", icon: "fullstack" },
       { name: "Database Application", icon: "database" },
       { name: "API Integration", icon: "api" },
+      { name: "Laravel", icon: "laravel" },
       { name: "Bootstrap", icon: "bootstrap" },
       { name: "React.js", icon: "react" }
     ]

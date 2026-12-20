@@ -49,29 +49,30 @@ export const projects = [
     result: "Deployed production-ready application seamlessly using Vercel with Git-based CI/CD workflows.",
     githubUrl: "",
     liveUrl: "https://kickoff-sply-clothing-shop.vercel.app",
-    image: "/images/kickoffsply.png"
+    image: "/images/kickoffsply.jpg"
   },
   {
     id: 4,
-    title: "Music Rental Management System - Full-Stack CRUD Web",
-    date: "2026",
-    type: "Collaborative Project",
+    title: "SIPEMMA – Restaurant Management & POS System",
+    date: "Aug – Nov 2026",
+    type: "Team Project",
     category: ["Web Development", "Full Stack"],
-    technologies: ["PHP", "MySQL", "JavaScript", "HTML5", "CSS3", "Web Hosting"],
-    description: "Collaborative web-based management system developed in a team of developers to streamline musical instrument rentals, transaction tracking, and customer administration.\n\n🔑 Live Demo Credentials:\n• Username: admin\n• Password: admin123",
-    problem: "A need for an efficient system to manage musical instrument rentals, track transactions, and handle customer administration.",
-    solution: "Designed structured relational database schemas (MySQL) supporting multi-table data integrity and implemented end-to-end CRUD functionalities.",
+    technologies: ["Laravel", "PHP", "Tailwind CSS", "Flowbite", "Midtrans", "OpenRouter API"],
+    description: "Laravel-based restaurant management & POS platform covering dine-in/take-away checkout with PB1 tax calculation, cash and Midtrans payments, menu and stock management, member loyalty points, KPI analytics, and an AI assistant.",
+    problem: "Restaurants often struggle with fragmented order tracking, manual PB1 tax calculation, stock discrepancies, and slow financial reporting across dine-in and take-away channels.",
+    solution: "Contributed to a full-stack Laravel restaurant POS featuring integrated dine-in/take-away checkout, automatic 10% PB1 tax calculation, cash and Midtrans online payments, live inventory tracking, member loyalty points, and an OpenRouter-powered AI assistant querying live sales and stock data.",
     features: [
-      "Designed and structured relational database schemas (MySQL)",
-      "End-to-end CRUD functionalities for Customer Records, Inventory, Rentals, and Returns",
-      "Role-based authentication and secure session handling",
-      "Intuitive, dark-mode responsive user interface",
-      "Live cloud web hosting deployment"
+      "Dine-in & take-away POS checkout with automatic PB1 tax calculation",
+      "Cash and Midtrans integrated payment gateway",
+      "Menu, ingredient stock management, and member loyalty points",
+      "Sales reporting with real-time KPI analytics & CSV export",
+      "AI assistant answering directly from live sales and stock data",
+      "Refined modern landing page UI and responsive dashboard"
     ],
-    challenges: "Ensuring multi-table data integrity and coordinating deployment on a live cloud web hosting environment.",
-    result: "Successfully launched an interactive full-stack web app that improves operational workflow and search efficiency.",
-    githubUrl: "",
-    liveUrl: "https://rentalalatmusik.free.nf",
-    image: "/images/rental.png"
+    challenges: "Integrating real-time payment callbacks, accurate stock deduction, and live sales/stock context for the AI assistant within a cohesive team Git workflow.",
+    result: "Delivered a responsive production POS & restaurant management system with real-time financial reporting, live AI assistance, and seamless landing page presentation on Vercel.",
+    githubUrl: "https://github.com/oryzaree/food-order",
+    liveUrl: "https://sipemma.vercel.app",
+    image: "/images/sipemma.png"
   }
 ];

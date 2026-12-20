@@ -4,6 +4,7 @@ import { motion } from 'framer-motion';
 import { ArrowLeft, ExternalLink, Calendar, Target, Wrench, AlertCircle, CheckCircle2 } from 'lucide-react';
 import { FaGithub as Github } from 'react-icons/fa';
 import { projects } from '../data/projects';
+import SkillIcon from '../components/SkillIcon';
 
 const ProjectDetail = () => {
   const { id } = useParams();
@@ -157,8 +158,12 @@ const ProjectDetail = () => {
               </h3>
               <div className="flex flex-wrap gap-2">
                 {project.technologies.map(tech => (
-                  <span key={tech} className="px-3 py-1.5 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-300">
-                    {tech}
+                  <span
+                    key={tech}
+                    className="inline-flex items-center gap-2 px-3 py-1.5 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-300"
+                  >
+                    <SkillIcon icon={tech} className="w-4 h-4 shrink-0" />
+                    <span>{tech}</span>
                   </span>
                 ))}
               </div>

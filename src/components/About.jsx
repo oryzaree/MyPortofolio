@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { BookOpen, Code, Terminal, GraduationCap } from 'lucide-react';
+import upnJatimLogo from '../assets/upn-jatim.png';
 
 const profileHighlights = [
   {
@@ -17,6 +18,8 @@ const profileHighlights = [
   },
   {
     icon: GraduationCap,
+    logo: upnJatimLogo,
+    logoAlt: 'Logo UPN Veteran Jawa Timur',
     label: 'Institution',
     value: 'UPN "Veteran" Jawa Timur',
     subValue: 'Surabaya, East Java',
@@ -134,14 +137,25 @@ const About = () => {
                       <p className="text-xs font-medium uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1">
                         {item.label}
                       </p>
-                      <p className="text-base md:text-lg font-semibold text-slate-900 dark:text-white group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors">
-                        {item.value}
-                      </p>
-                      {item.subValue && (
-                        <p className="text-sm text-slate-500 dark:text-slate-400 mt-0.5">
-                          {item.subValue}
-                        </p>
-                      )}
+                      <div className={item.logo ? 'flex items-center gap-3 mt-1.5' : ''}>
+                        {item.logo && (
+                          <img
+                            src={item.logo}
+                            alt={item.logoAlt}
+                            className="w-10 h-10 object-contain shrink-0 select-none"
+                          />
+                        )}
+                        <div>
+                          <p className="text-base md:text-lg font-semibold text-slate-900 dark:text-white group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors">
+                            {item.value}
+                          </p>
+                          {item.subValue && (
+                            <p className="text-sm text-slate-500 dark:text-slate-400 mt-0.5">
+                              {item.subValue}
+                            </p>
+                          )}
+                        </div>
+                      </div>
                     </div>
                   </div>
                 );

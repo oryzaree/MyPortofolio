@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { education } from '../data/education';
-import { GraduationCap, MapPin, Calendar } from 'lucide-react';
+import { MapPin, Calendar } from 'lucide-react';
 
 const Education = () => {
   return (
@@ -32,9 +32,18 @@ const Education = () => {
               <div className="absolute left-0 top-0 bottom-0 w-2 bg-primary-500"></div>
               
               <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-4">
-                <div>
-                  <h3 className="text-2xl font-bold text-slate-900 dark:text-white mb-1">{edu.institution}</h3>
-                  <p className="text-lg text-primary-600 dark:text-primary-400 font-medium">{edu.degree}</p>
+                <div className="flex items-center gap-4">
+                  {edu.logo && (
+                    <img
+                      src={edu.logo}
+                      alt={`Logo ${edu.institution}`}
+                      className="w-14 h-14 object-contain shrink-0 select-none"
+                    />
+                  )}
+                  <div>
+                    <h3 className="text-2xl font-bold text-slate-900 dark:text-white mb-1">{edu.institution}</h3>
+                    <p className="text-lg text-primary-600 dark:text-primary-400 font-medium">{edu.degree}</p>
+                  </div>
                 </div>
                 
                 {edu.gpa && (

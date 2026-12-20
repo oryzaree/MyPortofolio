@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { experiences } from '../data/experience';
-import { Briefcase, Building, Calendar, CheckCircle2 } from 'lucide-react';
+import { Briefcase, Calendar, CheckCircle2 } from 'lucide-react';
 
 const Experience = () => {
   return (
@@ -35,23 +35,34 @@ const Experience = () => {
                 </div>
 
                 <div className="md:grid md:grid-cols-2 gap-8 items-start">
-                  {/* Left Side (Date & Meta) - Desktop only for alternating layout if desired, 
-                      but for standard timeline, we put meta on left, content on right. */}
-                  <div className="md:text-right md:pr-12 mb-4 md:mb-0">
-                    <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-1">{exp.title}</h3>
-                    <div className="flex items-center md:justify-end gap-2 text-primary-600 dark:text-primary-400 font-medium mb-2 text-sm">
-                      <Building size={16} />
-                      {exp.organization}
-                    </div>
-                    <div className="flex items-center md:justify-end gap-2 text-slate-500 dark:text-slate-400 text-sm">
-                      <Calendar size={16} />
-                      {exp.date}
-                    </div>
-                    {exp.mode && (
-                      <div className="mt-2 text-xs font-medium text-slate-400 dark:text-slate-500 bg-slate-100 dark:bg-slate-800 inline-block px-2 py-1 rounded">
-                        {exp.mode}
+                  {/* Left Side (Date & Meta) */}
+                  <div className="md:pl-8 md:pr-10 mb-4 md:mb-0">
+                    <div className="flex items-start gap-4">
+                      {exp.logo && (
+                        <div className={`w-12 h-12 rounded-xl overflow-hidden shrink-0 border border-slate-200 dark:border-slate-700/80 shadow-sm flex items-center justify-center mt-0.5 ${exp.logoBg || 'bg-white p-1.5'}`}>
+                          <img
+                            src={exp.logo}
+                            alt={exp.organization}
+                            className="w-full h-full object-contain select-none"
+                          />
+                        </div>
+                      )}
+                      <div className="text-left">
+                        <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-0.5">{exp.title}</h3>
+                        <p className="text-primary-600 dark:text-primary-400 font-medium text-sm mb-2">
+                          {exp.organization}
+                        </p>
+                        <div className="flex items-center gap-2 text-slate-500 dark:text-slate-400 text-sm">
+                          <Calendar size={16} />
+                          <span>{exp.date}</span>
+                        </div>
+                        {exp.mode && (
+                          <div className="mt-2 text-xs font-medium text-slate-400 dark:text-slate-500 bg-slate-100 dark:bg-slate-800 inline-block px-2 py-1 rounded">
+                            {exp.mode}
+                          </div>
+                        )}
                       </div>
-                    )}
+                    </div>
                   </div>
 
                   {/* Right Side (Content) */}

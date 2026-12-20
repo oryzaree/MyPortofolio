@@ -1,57 +1,34 @@
+import asahLogo from '../assets/asah-logo.jpg';
+import javateknoLogo from '../assets/javatekno-logo.png';
+
 export const experiences = [
   {
     id: 1,
-    title: "Full Stack Web Development Bootcamp",
-    organization: "Coding Camp powered by DBS Foundation 2.0 × Dicoding",
-    date: "March 2026 – Present",
-    mode: "Online – Project Based",
+    title: "AI Full Stack Developer",
+    organization: "Asah led by Dicoding Supported by GoTo",
+    logo: asahLogo,
+    logoBg: "bg-white p-1",
+    date: "18 August 2026 – Present",
+    mode: "Online – Independent Study Program",
     type: "Training",
     highlights: [
-      "Developed full-stack web application",
-      "HTML",
-      "CSS",
-      "JavaScript",
-      "PHP",
-      "3 CRUD-based modules",
-      "Database integration",
-      "Agile principles",
-      "Task delegation",
-      "Code reviews",
-      "Weekly demos"
-    ]
+      "Following a structured, industry-oriented curriculum in web development and AI integration, covering JavaScript, React, back-end development, and AI-powered web applications.",
+      "Working through project-based assignments with expert code review, including a team capstone project for portfolio development."
+    ],
+    badges: ["JavaScript", "React", "Back-End", "AI Integration"]
   },
   {
     id: 2,
-    title: "Microsoft Elevate Training Center (METC)",
-    organization: "Microsoft Indonesia & Dicoding",
-    date: "May 2026 – Present",
+    title: "Web Developer Intern",
+    organization: "Javatekno Mitra Solusi",
+    logo: javateknoLogo,
+    logoBg: "bg-white p-1.5",
+    date: "3 August 2026 – Present",
     type: "Training",
     highlights: [
-      "Data Science",
-      "AI",
-      "Machine Learning",
-      "Microsoft Fabric",
-      "Large-scale data analytics",
-      "Machine Learning fundamentals",
-      "Model evaluation",
-      "Python"
+      "Contributing to full-stack development of TEMPATIN, a Laravel-based boarding house platform, implementing Blade UI views and backend features.",
+      "Collaborating through Git in a team workflow, integrating features across UI and backend and resolving merge conflicts."
     ],
-    badges: ["Data Science", "AI", "Machine Learning", "Python"]
-  },
-  {
-    id: 3,
-    title: "Secretary",
-    organization: "Click Photography",
-    date: "June 2022 – June 2024",
-    type: "Organization",
-    highlights: [
-      "Managed organizational administration",
-      "Meeting documentation",
-      "Correspondence",
-      "Activity archives",
-      "Meeting preparation",
-      "Activity schedule coordination",
-      "Official communication"
-    ]
+    badges: ["Laravel", "PHP", "Blade UI", "Git"]
   }
 ];

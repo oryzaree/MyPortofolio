@@ -52,7 +52,7 @@ const Skills = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.6, delay: idx * 0.1 }}
-              className="bg-slate-50 dark:bg-slate-900/50 rounded-2xl p-8 border border-slate-100 dark:border-slate-800"
+              className="bg-slate-50 dark:bg-slate-900/50 rounded-2xl p-8 shadow-[0_0_32px_2px_rgba(37,99,235,0.10)] dark:shadow-[0_0_38px_4px_rgba(37,99,235,0.16)] hover:shadow-[0_0_40px_4px_rgba(37,99,235,0.15)] dark:hover:shadow-[0_0_46px_6px_rgba(59,130,246,0.22)] transition-shadow duration-300"
             >
               <div className="flex items-center gap-3 mb-6 pb-4 border-b border-slate-200 dark:border-slate-800">
                 <div className="p-2 bg-primary-100 dark:bg-primary-900/30 text-primary-600 dark:text-primary-400 rounded-lg">
