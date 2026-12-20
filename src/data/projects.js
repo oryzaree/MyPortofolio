@@ -47,7 +47,7 @@ export const projects = [
     ],
     challenges: "Optimizing application bundling and build pipeline using Vite for fast page loading and performance.",
     result: "Deployed production-ready application seamlessly using Vercel with Git-based CI/CD workflows.",
-    githubUrl: "",
+    githubUrl: "https://github.com/oryzaree/Kickoff.Sply_ClothingShop",
     liveUrl: "https://kickoff-sply-clothing-shop.vercel.app",
     image: "/images/kickoffsply.jpg"
   },

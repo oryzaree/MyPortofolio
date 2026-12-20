@@ -68,7 +68,7 @@ const About = () => {
 
             <div className="space-y-5 text-slate-600 dark:text-slate-400 text-base md:text-lg leading-relaxed">
               <p className="border-l-2 border-primary-500/60 pl-5 text-slate-700 dark:text-slate-300">
-                I am an Informatics student at UPN &ldquo;Veteran&rdquo; Jawa Timur with a current GPA of 3.82/4.00. My academic journey has instilled in me a deep appreciation for logical problem-solving and software architecture.
+                I am an Informatics student at UPN &ldquo;Veteran&rdquo; Jawa Timur with a current GPA of 3.85/4.00. My academic journey has instilled in me a deep appreciation for logical problem-solving and software architecture.
               </p>
               <p>
                 I have hands-on experience in full-stack web development, ranging from building responsive user interfaces using HTML, CSS, and JavaScript, to handling backend logic and database integration using PHP and modern frameworks.
@@ -101,7 +101,7 @@ const About = () => {
 
               <div className="flex items-baseline gap-2 mb-3">
                 <span className="text-5xl font-extrabold tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-primary-600 to-blue-500 dark:from-primary-400 dark:to-blue-400">
-                  3.82
+                  3.85
                 </span>
                 <span className="text-lg font-medium text-slate-400 dark:text-slate-500">
                   / 4.00 GPA
@@ -111,7 +111,7 @@ const About = () => {
               <div className="w-full h-1.5 bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden">
                 <motion.div
                   initial={{ width: 0 }}
-                  whileInView={{ width: '95.5%' }}
+                  whileInView={{ width: '96.25%' }}
                   viewport={{ once: true }}
                   transition={{ duration: 1, delay: 0.4, ease: 'easeOut' }}
                   className="h-full bg-gradient-to-r from-primary-600 to-blue-500 dark:from-primary-400 dark:to-blue-400 rounded-full"
